@@ -1,2 +1,23 @@
-# cyber-toolkit
-Small defensive security tools in Python, standard library only
+# Cyber Toolkit
+
+Small defensive security tools in Python. Standard library only, so there is nothing to install.
+
+```
+python -m cybertoolkit --help
+```
+
+| Command | What it does | Example |
+|---|---|---|
+| `version` | Show the toolkit version | `version` |
+
+Put `python -m cybertoolkit` before each example.
+
+## Tests
+
+```
+python -m unittest discover
+```
+
+## Responsible use
+
+For learning and defence. Only test systems you own or have permission to test.
