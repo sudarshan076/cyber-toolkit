@@ -1,0 +1,5 @@
+{
+  "message": "Flag bait words and link shorteners",
+  "try": "python -m cybertoolkit phish \"https://bit.ly/abc\"",
+  "learn": "Bait words create urgency, and shorteners hide the destination. Try: add words you have seen in local scam messages."
+}

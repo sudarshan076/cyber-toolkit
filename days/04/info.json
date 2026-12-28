@@ -1,0 +1,5 @@
+{
+  "message": "Add password strength meter",
+  "try": "python -m cybertoolkit strength",
+  "learn": "Entropy in bits = length x log2(size of the character pool), so length matters most. Try: compare a short complex password with a long simple one."
+}

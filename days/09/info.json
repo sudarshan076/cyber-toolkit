@@ -1,0 +1,5 @@
+{
+  "message": "Start phishing link checker",
+  "try": "python -m cybertoolkit phish \"http://example.com@evil.test/login\"",
+  "learn": "In http://bank.com@evil.test the real site is evil.test, because text before @ is a username. Try: add a check for links over 100 characters."
+}

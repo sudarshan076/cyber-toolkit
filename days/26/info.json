@@ -1,0 +1,5 @@
+{
+  "message": "Check for open ports on own machines",
+  "try": "python -m cybertoolkit openports 127.0.0.1",
+  "learn": "Every open port is a program listening for connections. Try: find out which program owns each open port."
+}

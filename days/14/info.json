@@ -1,0 +1,5 @@
+{
+  "message": "Scan a text file for phishing links",
+  "try": "python -m cybertoolkit phish-file message.txt",
+  "learn": "Regular expressions pull links out of messy text. Try: save a suspicious message as message.txt and scan it."
+}

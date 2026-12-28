@@ -1,0 +1,5 @@
+{
+  "message": "Audit security headers",
+  "try": "python -m cybertoolkit header-audit example.com",
+  "learn": "Security headers tell the browser to block whole types of attack. Try: explain in your own words what HSTS does."
+}

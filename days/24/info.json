@@ -1,0 +1,5 @@
+{
+  "message": "List devices seen on the local network",
+  "try": "python -m cybertoolkit neighbours",
+  "learn": "ARP links IP addresses to hardware (MAC) addresses on your own network. Try: match each entry to a device you own."
+}

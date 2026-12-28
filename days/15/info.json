@@ -1,0 +1,5 @@
+{
+  "message": "Add headers command and web helper",
+  "try": "python -m cybertoolkit headers example.com",
+  "learn": "Headers are what a server says about a page before sending it. Try: compare the headers of two sites you use."
+}

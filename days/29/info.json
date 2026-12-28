@@ -1,0 +1,5 @@
+{
+  "message": "Check passwords against known data breaches",
+  "try": "python -m cybertoolkit pwned",
+  "learn": "Only the first 5 characters of the hash are sent, so the service never learns the password. Try: read about k-anonymity."
+}

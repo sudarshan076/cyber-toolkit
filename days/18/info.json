@@ -1,0 +1,5 @@
+{
+  "message": "Check TLS certificate expiry",
+  "try": "python -m cybertoolkit cert example.com",
+  "learn": "An expired certificate breaks a site for every visitor. Try: check when your favourite site's certificate runs out."
+}

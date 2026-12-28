@@ -1,0 +1,5 @@
+{
+  "message": "Estimate time to crack a password",
+  "try": "python -m cybertoolkit crack-time",
+  "learn": "The same password can last seconds or centuries depending on the hash used to store it. Try: read why bcrypt is deliberately slow."
+}

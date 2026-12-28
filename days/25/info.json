@@ -1,0 +1,5 @@
+{
+  "message": "Alert when a new device joins the network",
+  "try": "python -m cybertoolkit new-devices",
+  "learn": "Phones often use a random MAC address, so one phone can look new again. Try: run it before and after connecting a phone."
+}

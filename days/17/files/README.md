@@ -1,0 +1,34 @@
+# Cyber Toolkit
+
+Small defensive security tools in Python. Standard library only, so there is nothing to install.
+
+```
+python -m cybertoolkit --help
+```
+
+| Command | What it does | Example |
+|---|---|---|
+| `version` | Show the toolkit version | `version` |
+| `ipinfo` | Say whether an IP is public, private or reserved | `ipinfo 192.168.1.10` |
+| `myip` | Show this computer's local and public IP | `myip` |
+| `strength` | Estimate how strong a password is | `strength` |
+| `crack-time` | Estimate how long a password would take to guess | `crack-time` |
+| `bruteforce` | Simulate brute force on a short password you type | `bruteforce` |
+| `passgen` | Generate random passwords | `passgen --length 20` |
+| `phish` | Check a link for signs of phishing | `phish "http://paypa1.com/login"` |
+| `phish-file` | Check every link in a text file | `phish-file message.txt` |
+| `headers` | Show the response headers of a website | `headers example.com` |
+| `header-audit` | Find missing security headers on a website | `header-audit example.com` |
+| `webtech` | Guess what a website is built with | `webtech example.com` |
+
+Put `python -m cybertoolkit` before each example.
+
+## Tests
+
+```
+python -m unittest discover
+```
+
+## Responsible use
+
+For learning and defence. Only test systems you own or have permission to test.

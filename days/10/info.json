@@ -1,0 +1,5 @@
+{
+  "message": "Flag raw IP and punycode hosts in links",
+  "try": "python -m cybertoolkit phish \"http://192.0.2.7/login\"",
+  "learn": "Punycode (xn--) lets letters from other alphabets imitate Latin ones. Try: look up \"homograph attack\"."
+}

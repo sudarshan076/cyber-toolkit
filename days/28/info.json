@@ -1,0 +1,5 @@
+{
+  "message": "Scan a folder for leaked secrets",
+  "try": "python -m cybertoolkit secretscan .",
+  "learn": "A key pushed to GitHub must be replaced, because it stays in the history. Try: scan your other projects before pushing them."
+}

@@ -1,0 +1,5 @@
+{
+  "message": "Compare a folder with its baseline",
+  "try": "python -m cybertoolkit integrity .",
+  "learn": "Set operations make comparing two snapshots short and clear. Try: edit a file, delete another, then run it."
+}

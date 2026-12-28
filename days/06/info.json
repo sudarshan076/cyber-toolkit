@@ -1,0 +1,5 @@
+{
+  "message": "Add offline brute-force simulator",
+  "try": "python -m cybertoolkit bruteforce",
+  "learn": "Each extra character multiplies the work by 36. Try: time a 3, 4 and 5 character password and compare."
+}

@@ -1,0 +1,27 @@
+# Cyber Toolkit
+
+Small defensive security tools in Python. Standard library only, so there is nothing to install.
+
+```
+python -m cybertoolkit --help
+```
+
+| Command | What it does | Example |
+|---|---|---|
+| `version` | Show the toolkit version | `version` |
+| `ipinfo` | Say whether an IP is public, private or reserved | `ipinfo 192.168.1.10` |
+| `myip` | Show this computer's local and public IP | `myip` |
+| `strength` | Estimate how strong a password is | `strength` |
+| `crack-time` | Estimate how long a password would take to guess | `crack-time` |
+
+Put `python -m cybertoolkit` before each example.
+
+## Tests
+
+```
+python -m unittest discover
+```
+
+## Responsible use
+
+For learning and defence. Only test systems you own or have permission to test.

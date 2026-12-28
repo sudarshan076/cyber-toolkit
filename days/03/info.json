@@ -1,0 +1,5 @@
+{
+  "message": "Add myip command for local and public address",
+  "try": "python -m cybertoolkit myip",
+  "learn": "Connecting a UDP socket sends no packet, but makes the system choose which local address it would use. Try: run it on Wi-Fi, then on mobile data."
+}

@@ -1,0 +1,5 @@
+{
+  "message": "Add risk score to phishing checker",
+  "try": "python -m cybertoolkit phish \"http://paypa1.com/login\"",
+  "learn": "A score combines weak signals, but a low score never proves a link is safe. Try: test ten real links and adjust the points."
+}

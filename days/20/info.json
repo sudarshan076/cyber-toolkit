@@ -1,0 +1,5 @@
+{
+  "message": "Generate a website security report",
+  "try": "python -m cybertoolkit webreport example.com",
+  "learn": "Reporting clearly is a big part of security work. Try: run it on a site you own and fix one finding."
+}

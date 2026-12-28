@@ -1,0 +1,5 @@
+{
+  "message": "Add secure password generator",
+  "try": "python -m cybertoolkit passgen --length 20",
+  "learn": "The random module is predictable. The secrets module is made for security. Try: add an option that leaves out confusing characters like l and 1."
+}

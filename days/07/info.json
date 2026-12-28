@@ -1,0 +1,5 @@
+{
+  "message": "Detect common passwords in strength meter",
+  "try": "python -m cybertoolkit strength",
+  "learn": "Attackers try leaked passwords first, so \"P@ssw0rd\" is weak despite its symbols. Try: add five passwords common in your country."
+}

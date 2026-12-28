@@ -1,0 +1,5 @@
+{
+  "message": "Add file hashing and checksum verification",
+  "try": "python -m cybertoolkit hashfile README.md",
+  "learn": "Changing one byte changes the whole hash, which is how you verify a download. Try: verify a Linux ISO's published SHA-256."
+}

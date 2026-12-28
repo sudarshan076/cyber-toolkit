@@ -1,0 +1,5 @@
+{
+  "message": "Detect look-alike brand domains",
+  "try": "python -m cybertoolkit phish \"https://paypa1.com\"",
+  "learn": "Edit distance counts the changes needed to turn one word into another. Try: add your bank and eSewa or Khalti to BRANDS."
+}

@@ -1,0 +1,5 @@
+{
+  "message": "Analyse SSH logs for failed logins",
+  "try": "python -m cybertoolkit authlog auth.log",
+  "learn": "Many failures from one address is the usual sign of a brute-force attack. Try: also count which usernames were tried."
+}

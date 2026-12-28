@@ -1,0 +1,5 @@
+{
+  "message": "Detect website technologies",
+  "try": "python -m cybertoolkit webtech example.com",
+  "learn": "Sites leak their technology through headers, cookies and file paths. Try: add a pattern for a tool you know."
+}

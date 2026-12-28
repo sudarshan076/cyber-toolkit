@@ -1,0 +1,5 @@
+{
+  "message": "Add interactive menu and release 1.0.0",
+  "try": "python -m cybertoolkit menu",
+  "learn": "Version 1.0.0 tells people the project is ready to use. Try: create a release from the GitHub page, then pin the repo on your profile."
+}

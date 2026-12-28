@@ -1,0 +1,5 @@
+{
+  "message": "Add ipinfo command to classify IP addresses",
+  "try": "python -m cybertoolkit ipinfo 192.168.1.10",
+  "learn": "Private ranges (10.x, 172.16-31.x, 192.168.x) never travel over the internet. Try: look up 100.64.0.1 and find out what CGNAT is."
+}

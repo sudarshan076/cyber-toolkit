@@ -1,0 +1,5 @@
+{
+  "message": "Set up toolkit with auto-discovered commands",
+  "try": "python -m cybertoolkit version",
+  "learn": "pkgutil finds every module in the commands folder, so adding a file adds a command. Try: change the parser description in cli.py to your own words."
+}

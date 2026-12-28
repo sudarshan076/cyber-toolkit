@@ -1,0 +1,5 @@
+{
+  "message": "Add file integrity baseline",
+  "try": "python -m cybertoolkit baseline .",
+  "learn": "Tools like Tripwire use this idea to notice tampering. Try: make a baseline of a folder you care about."
+}

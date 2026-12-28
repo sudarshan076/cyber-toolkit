@@ -1,0 +1,5 @@
+{
+  "message": "Check robots.txt and security.txt",
+  "try": "python -m cybertoolkit sitefiles example.com",
+  "learn": "security.txt tells researchers where to report bugs. Try: find a big company that publishes one."
+}
