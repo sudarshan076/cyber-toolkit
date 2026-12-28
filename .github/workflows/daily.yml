@@ -1,0 +1,35 @@
+name: Add today's part
+
+on:
+  workflow_dispatch:
+    inputs:
+      extra:
+        description: Add another part even if one was added today
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency: daily-part
+
+jobs:
+  add:
+    runs-on: ubuntu-latest
+    env:
+      TZ: Asia/Kathmandu
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: project
+      - uses: actions/checkout@v4
+        with:
+          ref: parts
+          path: parts
+      - name: Test, commit and push the next part
+        env:
+          EXTRA: ${{ inputs.extra }}
+        run: |
+          git -C project config user.name "${{ github.repository_owner }}"
+          git -C project config user.email "${{ github.repository_owner_id }}+${{ github.repository_owner }}@users.noreply.github.com"
+          python3 parts/add_part.py project "$EXTRA"
