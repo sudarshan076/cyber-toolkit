@@ -10,6 +10,7 @@ python -m cybertoolkit --help
 |---|---|---|
 | `version` | Show the toolkit version | `version` |
 | `ipinfo` | Say whether an IP is public, private or reserved | `ipinfo 192.168.1.10` |
+| `myip` | Show this computer's local and public IP | `myip` |
 
 Put `python -m cybertoolkit` before each example.
 
